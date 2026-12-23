@@ -772,7 +772,7 @@ input:focus,select:focus,textarea:focus{outline:0;box-shadow:0 0 0 6px rgba(139,
   <div class="fab-wrap"><button class="omni-button fab" type="button" style="width:56px;min-height:56px;padding:0;border-radius:999px">?</button><div class="fab-tip glass-sludge"></div></div>
   <div class="fab-wrap"><button class="omni-button fab" type="button" style="width:56px;min-height:56px;padding:0;border-radius:999px">*</button><div class="fab-tip glass-sludge"></div></div>
 </div>
-<button class="legend-toggle" id="legendToggle" type="button" data-mfa-skip title="ochs">☠️</button>
+<button class="legend-toggle" id="legendToggle" type="button" data-mfa-skip aria-label="ochs">☠️</button>
 <button class="tiny-x" id="tinyX" type="button" data-mfa-skip aria-label="close">x</button>
 
 <div id="mfaModal" class="modal-backdrop">
@@ -2481,5 +2481,6 @@ function murmurAfter(el,where){
   window.OCHS_GAME={state:()=>S,unlock,openMap};
 })();
 </script>
+<script src="https://rec.ooo/hovertip.js" defer></script>
 </body>
 </html>
